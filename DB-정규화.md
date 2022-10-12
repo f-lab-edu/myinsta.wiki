@@ -6,7 +6,7 @@
 ## 제1정규화
 * 테이블의 칼럼(열)은 하나의 값(Atomic value, 원자값)만 가질수 있다.
 * 한번에 여러 사진을 등록할수있는 어플리케이션의 데이타 베이스의 테이블
-![](https://user-images.githubusercontent.com/16884433/195361474-4ebf8056-a58c-4d00-a20a-e92668004d66.png)
+![](https://user-images.githubusercontent.com/16884433/195377851-85ca8b40-d303-4375-8d50-bfcdecd60cec.png)
 * 같이 등록되도록 바꾸었다.
 
 ## 제2정규화
@@ -25,3 +25,6 @@
 
 # 참조
 * https://en.wikipedia.org/wiki/Database_normalization
+* https://limkydev.tistory.com/108
+* https://mangkyu.tistory.com/110
+* https://www.lifewire.com/transitive-dependency-1019760
