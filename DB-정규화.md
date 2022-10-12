@@ -22,10 +22,10 @@
 
 ## BCNF정규화
 * 제3정규화가 진행된 테이블의 후보키가 아닌 애트리뷰트가 다른 후보키를 함수적으로 결정하면 BCNF가 아니다.
-* ![](https://brownbears.tistory.com/542)
+![](https://brownbears.tistory.com/542)
 * 출처 https://brownbears.tistory.com/542
 * 위 테이블에서 {이름, 과목명}을 기본키라고 하면, 교수(애트리뷰트)가 과목명(후보키)를 정하는 종속이 발생 BCNF가 아니다
-* ![](https://brownbears.tistory.com/542)
+![](https://brownbears.tistory.com/542)
 * 출처 https://brownbears.tistory.com/542
 * 위처럼 나눠 주어야 한다
 
