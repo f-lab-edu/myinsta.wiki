@@ -6,7 +6,7 @@
 ## 제1정규화
 * 테이블의 칼럼(열)은 하나의 값(Atomic value, 원자값)만 가질수 있다.
 * 한번에 여러 사진을 등록할수있는 어플리케이션의 데이타 베이스의 테이블
-![](<img width="970" alt="Screen Shot 2022-10-12 at 10 30 00 PM" src="https://user-images.githubusercontent.com/16884433/195355909-132f6720-4ea6-4e24-9b4c-fbc77370392b.png">)
+![](https://user-images.githubusercontent.com/16884433/195355909-132f6720-4ea6-4e24-9b4c-fbc77370392b.png)
 * 같이 등록되도록 바꾸었다.
 
 ## 제2정규화
