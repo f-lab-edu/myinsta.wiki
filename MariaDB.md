@@ -23,7 +23,13 @@
 7. 데이터 값들은 low byte first로 저장된다.
 
 ## InnoDB 특징
-
+1. 최대 1017개의 칼럼만 가능
+2. Transactional 하다.
+3. Tablespaces를 지원한다.
+* InnoDB는 테이블을 디스크의 tablespace라고 부르는 데이터 파일에 쓰기를 한다.
+* 각각의 tablespace는 하나 또는 그 이상의 InnoDB 테이블들을 가질수있다.
+4. Foreign key를 지원한다.
+5. Row locking을 한다.
 
 
 ## Data Type
@@ -50,3 +56,5 @@
 * https://thefif19wlsvy.tistory.com/m/26
 * https://dev.mysql.com/doc/refman/8.0/en/storage-engines.html
 * https://www.mongodb.com/docs/manual/core/storage-engines/
+* https://mariadb.com/kb/en/innodb/
+* https://mariadb.com/kb/en/myisam-storage-engine/
