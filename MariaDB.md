@@ -20,7 +20,6 @@
 * row locking이 아니라 table locking을 사용한다. 때문에 성능상의 이슈가 있다고 한다. 테이블의 내용이 사용되는동안 테이블에 접근 불가능.
 5. key buffer를 지원한다.
 6. Concurrent inserts를 지원한다.
-7. 데이터 값들은 low byte first로 저장된다.
 
 ## InnoDB 특징
 1. 최대 1017개의 칼럼만 가능
@@ -31,6 +30,10 @@
 4. Foreign key를 지원한다.
 5. Row locking을 한다.
 
+## 두가지 Storage Engine 비교
+* 무결성을 위해 transaction을 사용하는 InnoDB는 MyISAM에 비해 안정성이 높다고 할수있다.
+* 자동 롤백을 지원하는 InnoDB 그리고 수동 롤백을 하여야 하는 MyISAM.
+* table locking을 사용 하는 MyISAM은 한 테이블 정보를 여러사람이 읽어오는 작업이 많은 형태에 잘 어울리고, row locking을 사용 하는 InnoDB는 여러 사람이 한 테이블에 동시에 수정을 하는 작업이 많은 서버에 잘 어울린다.
 
 ## Data Type
 
