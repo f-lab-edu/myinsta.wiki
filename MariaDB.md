@@ -35,6 +35,18 @@
 * 자동 롤백을 지원하는 InnoDB 그리고 수동 롤백을 하여야 하는 MyISAM.
 * table locking을 사용 하는 MyISAM은 한 테이블 정보를 여러사람이 읽어오는 작업이 많은 형태에 잘 어울리고, row locking을 사용 하는 InnoDB는 여러 사람이 한 테이블에 동시에 수정을 하는 작업이 많은 서버에 잘 어울린다.
 
+## MVCC multi-version concurrency control
+* 데이터베이스에서 동시성을 위해 사용하는 방법
+* 버전이라는 이릅에서 보이듯이 특정 시점의 상태를 일컫는 Snapshot을 사용, 변경전 데이터 상태, 후 상태, 완료 상태등의 여러 버전의 상태를 가지게 된다는 의미이다.
+* InnoDB는 이러한 정보들을 Rollback Segment라고 부르는 자료구조안의 Undo Tablespace에 저장하며 이를 이용하여 rollback을 수행한다.
+* InnoDB는 이 Rollback Segment의 정보들을 이용하여 Consistent read를 수행한다.
+* InnoDB는 non-locking consistent read를 수행하는데, 기본 옵션의 InnoDB는 현재 수행중인 transaction은 다른 concurrent transaction의 결과를 반영할수없다. 하지만 TRANSACTION WITH CONSISTENT SANPSHOT모드를 사용하면 sanpshot의 정보가 각 concurrent transaction들에게 반영되어 서로 공유가 된다. 이를 Multi-version concurrency control이라고 InnoDB reference에서는 말하고있다.
+* 또한, 이 Rollback Segment의 Undo log들은 2가지로 나뉘는데 insert & Update undo log로 나뉜다. 
+* insert log는 transaction rollback에만 사용되며 transaction commit후 버려진다.
+* Update undo log는 consistent read에 사용되며, 더이상 참조중인 sanpshot에 변화가 일어나지 않으면 버려진다.
+
+
+
 ## Data Type
 
 ### Numeric
@@ -61,3 +73,6 @@
 * https://www.mongodb.com/docs/manual/core/storage-engines/
 * https://mariadb.com/kb/en/innodb/
 * https://mariadb.com/kb/en/myisam-storage-engine/
+* https://dev.mysql.com/doc/refman/8.0/en/innodb-multi-versioning.html
+* https://dev.mysql.com/doc/refman/8.0/en/innodb-undo-tablespaces.html
+* https://dev.mysql.com/doc/refman/8.0/en/innodb-consistent-read.html
