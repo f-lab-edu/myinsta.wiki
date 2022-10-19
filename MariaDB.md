@@ -1,4 +1,31 @@
 # MariaDB
+
+## Storage Engine
+* 데이터베이스에서 데이터를 어떠한 방식으로 저장하고 접근할 지에 대한 기능을 제공
+* 스토리지 엔진에 따라 성능, 안정성, 트랜젝션 제공유무의 차이점이 있다.
+
+## Storage Engine종류
+* MariaDB에서 사용자가 사용할수 있는 Storage Engine에는 여러가지 종류가 있지만, 그중 default로 사용되는 Stroage Engine InnoDB와 MyISAM에 대하여 알아보도록 하겠다.
+
+## MyISAM
+* MyISAM은 MySQL 3.23 부터 기본으로 사용되던 Storage Engine으로 5.5버전에서 InnoDB가 그 자리를 차지 하기 전까지 사용되었다.
+
+## MyISAM 특징
+1. non-transactional
+* non-transactional, transaction을 지원하지 않는다. transaction을 지원 하지 않는다는것은, ACID를 지키기 위한, rollback, commit등을 하지 않는다. 즉, 결과가 오류여도 이미 데이터 베이스에 반영이 된다.
+2. forein key 미지원
+3. FULLTEXT index
+* FULLTEXT index는 칼럼중 CHAR, VARCHAR, TEXT로 생성된 칼럽에 만들어 지는데 해당칼럼의 일부로도 원하는 데이터를 검색할수있다.
+4. table locking
+* row locking이 아니라 table locking을 사용한다. 때문에 성능상의 이슈가 있다고 한다. 테이블의 내용이 사용되는동안 테이블에 접근 불가능.
+5. key buffer를 지원한다.
+6. Concurrent inserts를 지원한다.
+7. 데이터 값들은 low byte first로 저장된다.
+
+## InnoDB 특징
+
+
+
 ## Data Type
 
 ### Numeric
@@ -8,12 +35,18 @@
 * Auto_Increment, 자동 증가 옵션으로 선언된 변수는 데이터베이스가 1씩 증가 시킬수있다.
 * https://mariadb.com/kb/en/auto_increment/
 * 종류로는 TINYINT(INT1), BOOLEAN, SMALLINT(INT2), MEDIUMINT(INT3), INT(INTEGER,INT4), BIGINT(INT8), DECIMAL(DEC,NUMERIC,FIXED,NUMBER),FLOAT,DOUBLE(DOUBLEPRECISION),BIT,Floating-point Accuracy가 있다.
+
 ### String
 * 문자열과 바이너리 스트링을 저장하는데 표현하는데 사용되는 데이터 타입으로, 캐릭터-셋을 사용하는 문자열을 표현하는데 사용 하는 CHAR , TEXT등이 있고, 바이너리 파일을 표현하는데 사용하는 Binary, BLOB등이 있다.
+
 ### Date and Time
 * DATETIME
 날짜+시간의 조합으로 이루어진 데이터 타입, 'YYYY-MM-DD HH:MM:SS.ffffff'의 형식을 가지며 1000-01-01 00:00:00.000000 ~ 9999-12-31 23:59:59.999999의 범위를 가진다. 사용시 지역시간을 자동으로 변환해주지 않으므로 직접 세팅 해줘야한다. 만일 일광절약시간을 사용하지 않는 지역시를사용할경우 MariaDB는 정확하지 않은 시간을 가질수있다.
 * TIMESTAMP
 형식은 YYYY-MM-DD HH:MM:SS.ffffff로 DATETIME과 같다. 사용시 row가 추가되거나 업데이트되는 순간의 시간이 자동으로 저장된다. 즉, 사용자가 직접 값을 삽입하는게 아닌 MariaDB가 자동으로 삽입하는 데이터이다. '1970-01-01 00:00:01' ([UTC](https://mariadb.com/kb/en/coordinated-universal-time/)) and '2038-01-19 03:14:07' ([UTC](https://mariadb.com/kb/en/coordinated-universal-time/)).의 범위를 갖는다. 지역시는 자동으로 UTC로 저장이 되며 데이터를 불러올때 사용지역의 지역시로 자동 변환되어 불러온다.
+
 ## 참고
 * https://mariadb.com/kb/en/data-types/
+* https://thefif19wlsvy.tistory.com/m/26
+* https://dev.mysql.com/doc/refman/8.0/en/storage-engines.html
+* https://www.mongodb.com/docs/manual/core/storage-engines/
