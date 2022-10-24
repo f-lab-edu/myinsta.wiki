@@ -37,6 +37,10 @@
 # MySQL WorkBench를 통하여 접속하기
 1. Oracle 계정 생성후 MySQL workbench download
 * https://dev.mysql.com/downloads/workbench/
+2. MySQL Workbench Connnection Setup
+* ![](https://user-images.githubusercontent.com/16884433/197440764-cccae3cd-2c14-4069-b0a6-23489f0575dc.png)
+3. Connect
+* ![](https://user-images.githubusercontent.com/16884433/197440925-a85a654c-cdc6-46ac-8875-79109be98991.png)
 
 
 # 참조 링크 
