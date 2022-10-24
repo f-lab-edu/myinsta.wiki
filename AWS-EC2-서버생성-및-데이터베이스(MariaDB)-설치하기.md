@@ -1,7 +1,7 @@
 # 정의
 * Amazon Web Service에서 제공하는 원격 서버
 
-# Set up
+# EC2 Server Set up
 1. AWS 계정 생성
 2. Key-pair 생성
 * ![](https://user-images.githubusercontent.com/16884433/197421489-c9282ad6-7535-4d8f-a302-7a9c81290891.png)
@@ -15,16 +15,29 @@
 * 내 컴퓨터에서만 접속 가능하도록 할수있음
 4. 서버 생성후 접속
 
-# 접속하기
+# Access EC2 Server
 1. SSH 접속 프로그램 다운로드
 2. chmod 400 key-pair-name.pem 실행
 * ![](https://user-images.githubusercontent.com/16884433/197422609-a168dd90-e3cc-48c4-8934-4ba8271db8fc.png)
 3. ssh 명령어 사용하여 접속하기
 * ![](https://user-images.githubusercontent.com/16884433/197422608-1325bc95-2b6f-42a4-9ccf-ae1c8089fa59.png)
 
-# 데이터베이스(MariaDB 설치해주기)
+# DB installing( MariaDB )
+1. sudo apt update ( 설치 가능한 패키지 리스트 업데이트 )
+* ![](https://user-images.githubusercontent.com/16884433/197424578-2214666f-57f8-4796-9244-dbaeac61290a.png)
+2. sudo apt install mariadb-server( MariaDB 설치해주기 )
+* ![](https://user-images.githubusercontent.com/16884433/197424594-6eef01fb-70db-439a-93af-e2e2af5c337c.png)
+3. sudo apt install mariadb-client( MariaDB 사용 툴 설치해 주기 )
+* ![](https://user-images.githubusercontent.com/16884433/197424606-35264153-7e30-494f-8076-9645fd6370ee.png)
+4. 설치 완료후 myslq_secure_installation을 통해 데이터베이스 접속 계정 보안 관리 해주기
+* ![](https://user-images.githubusercontent.com/16884433/197424641-ceb2a60d-2749-475f-93ff-a33d49cbbb43.png)
+* ![](https://user-images.githubusercontent.com/16884433/197424647-c988f175-4f23-4aec-ae9f-19cb84b87af4.png)
+* root_user 암호 생성, 익명 계정 및 테스트 데이터베이스 인스턴스삭제, 워크벤치를 사용할것 이므로 원격 접속을 허용 해둔 설정.
+
+# MySQL WorkBench를 통하여 접속하기
 
 
-
-
-* 참조 링크 https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html
+# 참조 링크 
+* https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html
+* https://mariadb.com/kb/en/installing-mariadb-deb-files/
+* https://mariadb.com/kb/en/mysql_secure_installation/
