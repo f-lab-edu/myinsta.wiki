@@ -35,6 +35,8 @@
 * root_user 암호 생성, 익명 계정 및 테스트 데이터베이스 인스턴스삭제, 워크벤치를 사용할것 이므로 원격 접속을 허용 해둔 설정.
 
 # MySQL WorkBench를 통하여 접속하기
+1. Oracle 계정 생성후 MySQL workbench download
+* https://dev.mysql.com/downloads/workbench/
 
 
 # 참조 링크 
