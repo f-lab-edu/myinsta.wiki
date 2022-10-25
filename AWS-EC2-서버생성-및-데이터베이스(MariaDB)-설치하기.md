@@ -42,6 +42,17 @@
 3. Connect
 * ![](https://user-images.githubusercontent.com/16884433/197440925-a85a654c-cdc6-46ac-8875-79109be98991.png)
 
+# MariaDB 개발용 계정 생성하기
+1. MariaDB root 계정으로 실행
+* ![](https://user-images.githubusercontent.com/16884433/197752431-cd98c341-7c0b-45c2-901e-90d226ddc30a.png)
+2. 계정 생성
+* ![](https://user-images.githubusercontent.com/16884433/197752711-2f130e85-3492-4123-966a-ae632e9ae4a7.png)
+3. 권한 부여
+* ![](https://user-images.githubusercontent.com/16884433/197752774-27cee5fb-ee80-484f-b703-12ba7173636e.png)
+4. 생성된 계정 확인
+* ![](https://user-images.githubusercontent.com/16884433/197752813-3263b0b3-f45b-467d-a34b-19f240d6c6c7.png)
+5. 부여된 권한 확인
+* ![](https://user-images.githubusercontent.com/16884433/197752865-6af02b65-bb5c-449a-9416-a24f5f6c668e.png)
 
 # 참조 링크 
 * https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html
