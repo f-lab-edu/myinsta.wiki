@@ -58,3 +58,5 @@
 * https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html
 * https://mariadb.com/kb/en/installing-mariadb-deb-files/
 * https://mariadb.com/kb/en/mysql_secure_installation/
+* https://mariadb.com/kb/en/create-user/
+* https://mariadb.com/kb/en/grant/
