@@ -58,6 +58,17 @@
 * 종류로는 TINYINT(INT1), BOOLEAN, SMALLINT(INT2), MEDIUMINT(INT3), INT(INTEGER,INT4), BIGINT(INT8), DECIMAL(DEC,NUMERIC,FIXED,NUMBER),FLOAT,DOUBLE(DOUBLEPRECISION),BIT,Floating-point Accuracy가 있다.
 
 ### String
+1. VARCHAR(N)
+* https://mariadb.com/kb/en/varchar/
+* N : 0~65,532
+* UTF-8의 경우 한글자에 3바이트를소비하여 최대 21,844의 길이를 가질수있다.
+
+2. TEXT
+
+3. VARCHAR vs TEXT
+* VARCHAR는 fully index 가능, TEXT는 정의된 길이만큼만 index가능
+* TEXT나 BLOB를 사용하는 SELECT는 결과를 저장할 임시 테이블이 디스크에 생성되게 한다. ( memory storage enging 대신 Aria storage engine을 사용하기 떄문 )
+
 * 문자열과 바이너리 스트링을 저장하는데 표현하는데 사용되는 데이터 타입으로, 캐릭터-셋을 사용하는 문자열을 표현하는데 사용 하는 CHAR , TEXT등이 있고, 바이너리 파일을 표현하는데 사용하는 Binary, BLOB등이 있다.
 
 ### Date and Time
