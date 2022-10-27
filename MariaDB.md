@@ -51,6 +51,9 @@
 * numeric 타입에 붙어 데이터 베이스에서 자동으로 증가 시켜주도록 하는 옵션
 * https://mariadb.com/docs/sql/features/constraints/xpand/auto-increment/
 * https://mariadb.com/kb/en/auto_increment/
+### 2. FOREIGN KEY
+* 다른 테이블의 참조를 위해 보관하는키.
+* 선언 전에 키 데이터 컬럼을 만들어 주고 선언하여야 한다. (Error Code: 1072, Key Column "key_name" dosn't exist in table. 에러 발생원인)
 
 ## Numeric
 * Numeric Data Type은 다음 세가지 옵션을 가질수 있다. Signed, Unsigned, Zerofill
