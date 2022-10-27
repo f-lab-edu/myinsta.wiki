@@ -46,6 +46,11 @@
 
 
 # Data Type
+## 옵션
+### 1. AUTO_INCREMENT
+* numeric 타입에 붙어 데이터 베이스에서 자동으로 증가 시켜주도록 하는 옵션
+* https://mariadb.com/docs/sql/features/constraints/xpand/auto-increment/
+* https://mariadb.com/kb/en/auto_increment/
 
 ## Numeric
 * Numeric Data Type은 다음 세가지 옵션을 가질수 있다. Signed, Unsigned, Zerofill
@@ -54,6 +59,11 @@
 * Auto_Increment, 자동 증가 옵션으로 선언된 변수는 데이터베이스가 1씩 증가 시킬수있다.
 * https://mariadb.com/kb/en/auto_increment/
 * 종류로는 TINYINT(INT1), BOOLEAN, SMALLINT(INT2), MEDIUMINT(INT3), INT(INTEGER,INT4), BIGINT(INT8), DECIMAL(DEC,NUMERIC,FIXED,NUMBER),FLOAT,DOUBLE(DOUBLEPRECISION),BIT,Floating-point Accuracy가 있다.
+
+### 1. bigint[(N)] [signed|unsigned|zerofill]
+* https://mariadb.com/kb/en/bigint/
+* 범위 : signed -9223372036854775808 - 9223372036854775807. unsigned 0 - 18446744073709551615.
+* 가질수있는 특성 NOT NULL AUTO_INCREMENT UNIQUE
 
 ## String
 1. VARCHAR(N)
